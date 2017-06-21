@@ -1,0 +1,1 @@
+Mohamed jama farah waxa ahay shaqsi u dhashay dalka ku yaala qaarada africa gaar ahan libaaxyada africa somalia waxan ku dashay magalada muqdisho sanadi 1996
